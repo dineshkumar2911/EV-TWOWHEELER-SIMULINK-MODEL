@@ -72,23 +72,23 @@ MATLAB · Simulink · Simscape Electrical · Simscape Battery · Stateflow · BL
 PWM · Battery modelling · Kalman filtering · Fault detection and protection logic
 
 ## 🔎TWO-WHEELER EV's FULL SPECIFICATIONS  FROM  SCRIPTS OUTPUTS
-_______________________________________________________________
-/////////////      Vehicle Specifications     //////////////////
- Parameter                    |                    Value
-______________________________________________________________
-Vehicle mass	                                    -  110 kg
-Rider mass	                                      -  75 kg
-Payload mass                                      -  15 kg
-Total design mass	                                -  200 kg
-Wheel radius                                     	-  0.15 m
-Wheelbase	                                        -  1.30 m
-Max speed	                                        -  90 km/h (25 m/s)
-0-40 km/h acceleration time                       -  3.5 s (3.17 m/s²)
-Max grade                                         -	 15°
-Required range	                                  -  150 km
-Drag coefficient (Cd)	                            -  0.65
-Frontal area	                                    -  0.60 m²
-Rolling resistance (Crr)                          -  0.015
+|_______________________________________________________________|
+|/////////////      Vehicle Specifications     //////////////////|
+| Parameter                    |                    Value       |
+|____________________________________________________________     |
+|Vehicle mass	                                   | -  110 kg  |
+|Rider mass	                                      |-  75 kg   |
+|Payload mass                                      |-  15 kg  |
+|Total design mass	                              |  -  200 kg |
+|Wheel radius                                     	|-  0.15 m  |
+|Wheelbase	                                       | -  1.30 m  |
+|Max speed	                                       | -  90 km/h (25 m/s) |
+|0-40 km/h acceleration time                       |-  3.5 s (3.17 m/s²) |
+|Max grade                                         |-	 15°  |
+|Required range	                                 | -  150 km |
+|Drag coefficient (Cd)	                           | -  0.65 |
+|Frontal area	                                    |-  0.60 m² |
+|Rolling resistance (Crr)                          |-  0.015 |
 ____________________________________________________________________
 ////////////        Battery Specifications     /////////////////
     Parameter	                   |                    Value
