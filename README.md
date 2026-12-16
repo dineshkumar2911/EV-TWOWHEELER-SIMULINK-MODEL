@@ -72,50 +72,51 @@ MATLAB · Simulink · Simscape Electrical · Simscape Battery · Stateflow · BL
 PWM · Battery modelling · Kalman filtering · Fault detection and protection logic
 
 ## 🔎TWO-WHEELER EV's FULL SPECIFICATIONS  FROM  SCRIPTS OUTPUTS
-|_______________________________________________________________|
-|/////////////      Vehicle Specifications     //////////////////|
-| Parameter                    |                    Value       |
-|____________________________________________________________     |
-|Vehicle mass	                                   | -  110 kg  |
-|Rider mass	                                      |-  75 kg   |
-|Payload mass                                      |-  15 kg  |
-|Total design mass	                              |  -  200 kg |
-|Wheel radius                                     	|-  0.15 m  |
-|Wheelbase	                                       | -  1.30 m  |
-|Max speed	                                       | -  90 km/h (25 m/s) |
-|0-40 km/h acceleration time                       |-  3.5 s (3.17 m/s²) |
-|Max grade                                         |-	 15°  |
-|Required range	                                 | -  150 km |
-|Drag coefficient (Cd)	                           | -  0.65 |
-|Frontal area	                                    |-  0.60 m² |
-|Rolling resistance (Crr)                          |-  0.015 |
-____________________________________________________________________
-////////////        Battery Specifications     /////////////////
-    Parameter	                   |                    Value
-____________________________________________________________________
-Configuration                                      -	 23S13P (299 cells)
-Cell type (as simulated)                           - 	Molicel INR21700-P45B
-Nominal voltage	                                   -  82.8 V
-Max voltage (full charge)                          -	96.6 V
-Min usable voltage	                               -  69.0 V
-Battery capacity	                                 -  65.0 Ah
-Battery energy                                     - 	5.382 kWh
-Usable energy                                      -  (10-100% SOC)	4.844 kWh
-Internal resistance                                -  35.38 mΩ (pack level)
-Peak current                                       -  (0-40 km/h accel)	124.94 A
-______________________________________________________________________
-///////////           Motor Specifications       ///////////////////
-Parameter	                         |                      Value
-______________________________________________________________________
-Rated power	                                       -  10.3 kW
-Peak power	                                       -  15.0 kW
-Peak torque	                                       -  55 Nm
-Continuous torque                                  -	35 Nm
-Max speed                                          -	6000 RPM
-Base speed                                         -	2604.4 RPM
-Gear ratio	                                       -  3:1
-Drivetrain efficiency	                             -  90%
-Motor efficiency	                                 -  92%
+## Vehicle Specifications
+
+| Parameter | Value |
+|:---|:---:|
+| Vehicle Mass | 110 kg |
+| Rider Mass | 75 kg |
+| Payload Mass | 15 kg |
+| **Total Design Mass** | **200 kg** |
+| Wheel Radius | 0.15 m |
+| Wheelbase | 1.30 m |
+| Maximum Speed | 90 km/h (25 m/s) |
+| 0–40 km/h Acceleration Time | 3.5 s |
+| Acceleration | 3.17 m/s² |
+| Maximum Gradeability | 15° |
+| Required Driving Range | 150 km |
+| Drag Coefficient (Cd) | 0.65 |
+| Frontal Area | 0.60 m² |
+| Rolling Resistance Coefficient (Crr) | 0.015 |
+## Battery Specifications
+
+| Parameter | Value |
+|:---|:---:|
+| Battery Configuration | 23S13P (299 Cells) |
+| Cell Type | Molicel INR21700-P45B |
+| Nominal Voltage | 82.8 V |
+| Maximum Voltage (Full Charge) | 96.6 V |
+| Minimum Usable Voltage | 69.0 V |
+| Battery Capacity | 65.0 Ah |
+| Total Battery Energy | 5.382 kWh |
+| Usable Energy (10–100% SOC) | 4.844 kWh |
+| Pack Internal Resistance | 35.38 mΩ |
+| Peak Current (0–40 km/h Acceleration) | 124.94 A |
+## Motor Specifications
+
+| Parameter | Value |
+|:---|:---:|
+| Rated Power | 10.3 kW |
+| Peak Power | 15.0 kW |
+| Peak Torque | 55 Nm |
+| Continuous Torque | 35 Nm |
+| Maximum Speed | 6000 RPM |
+| Base Speed | 2604.4 RPM |
+| Gear Ratio | 3:1 |
+| Drivetrain Efficiency | 90% |
+| Motor Efficiency | 92% |
 
 
 **Author:** Dinesh Kumar S
