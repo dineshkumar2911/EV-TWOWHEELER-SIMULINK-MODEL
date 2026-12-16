@@ -122,6 +122,6 @@ PWM · Battery modelling · Kalman filtering · Fault detection and protection l
 
 The Simulink model files are kept private. This section is a showcase of the
 project.
-
+simulationvideo(1).mp4
 
 **Author:** Dinesh Kumar S
