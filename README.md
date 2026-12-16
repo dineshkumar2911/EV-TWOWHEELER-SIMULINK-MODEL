@@ -118,5 +118,10 @@ PWM · Battery modelling · Kalman filtering · Fault detection and protection l
 | Drivetrain Efficiency | 90% |
 | Motor Efficiency | 92% |
 
+## 🔒 Note
+
+The Simulink model files are kept private. This section is a showcase of the
+project.
+
 
 **Author:** Dinesh Kumar S
